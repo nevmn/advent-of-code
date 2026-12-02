@@ -83,9 +83,9 @@ static int find_cost_for_outcome(const int boss_hp,
 }
 
 Result day21_part1(const char *input) {
-  const int boss_hp = 0;
-  const int boss_damage = 0;
-  const int boss_armor = 0;
+  int boss_hp = 0;
+  int boss_damage = 0;
+  int boss_armor = 0;
 
   const int parsed_count = sscanf(input, "Hit Points: %d\nDamage: %d\nArmor: %d", &boss_hp, &boss_damage, &boss_armor);
   assert(parsed_count == 3);
@@ -94,9 +94,9 @@ Result day21_part1(const char *input) {
 }
 
 Result day21_part2(const char *input) {
-  const int boss_hp = 0;
-  const int boss_damage = 0;
-  const int boss_armor = 0;
+  int boss_hp = 0;
+  int boss_damage = 0;
+  int boss_armor = 0;
 
   const int parsed_count = sscanf(input, "Hit Points: %d\nDamage: %d\nArmor: %d", &boss_hp, &boss_damage, &boss_armor);
   assert(parsed_count == 3);
